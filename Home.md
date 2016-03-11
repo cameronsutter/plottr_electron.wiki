@@ -1,6 +1,7 @@
 Welcome to the plottr_electron wiki!
 
 # Changelogs
+[make changelogs](make changelogs)
 [v0.0.1](v0.0.1)  
 [v.0.5.0](v0.5.0)  
 v.0.6.0  
