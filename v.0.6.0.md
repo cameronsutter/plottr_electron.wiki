@@ -1,6 +1,9 @@
 2016-05-05
 ==========
 
+  * bug fix: files without a version don't update
+    if a file didn’t have a version saved in it, they wouldn’t be able to
+    update, but I fixed that no prob
   * Bump version to 0.6.0
     closes [#17](https://github.com/cameronsutter/plottr_electron/issues/17)
     updated example file to version 0.6.0
