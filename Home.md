@@ -1,5 +1,13 @@
 Welcome to the plottr_electron wiki!
 
+# New Version Checklist
+- [ ] changelog
+- [ ] bump version number
+- [ ] update tour.plottr (trialmode)
+- [ ] migrations?
+- [ ] make builds (including trialmode)
+- [ ] make a new release in github
+
 # Changelogs
 [make changelogs](make-changelogs)  
 [v0.0.1](v0.0.1)  
