@@ -7,7 +7,7 @@ Welcome to the plottr_electron wiki!
 - [ ] make builds
 - [ ] make a new release in github
 - [ ] upload to gumroad
-- [ ] change mailchimp (landing page, signup form - confirmation & thank you emails)
+- [ ] change mailchimp (landing page, signup forms: confirmation & thank you emails)
 
 # Changelogs
 [make changelogs](make-changelogs)  
