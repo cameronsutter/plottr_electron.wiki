@@ -3,10 +3,11 @@ Welcome to the plottr_electron wiki!
 # New Version Checklist
 - [ ] changelog
 - [ ] bump version number
-- [ ] update tour.plottr (trialmode)
 - [ ] migrations?
-- [ ] make builds (including trialmode)
+- [ ] make builds
 - [ ] make a new release in github
+- [ ] upload to gumroad
+- [ ] change mailchimp (landing page, signup form - confirmation & thank you emails)
 
 # Changelogs
 [make changelogs](make-changelogs)  
