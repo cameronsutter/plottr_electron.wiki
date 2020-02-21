@@ -3,3 +3,5 @@
 * "941ff8": view backups
 * "7c6a3a": turn off backup
 * "dbfd51": turn on backup
+* "3c66c9": turn off allowPrerelease
+* "a56a8a": turn on allowPrerelease
