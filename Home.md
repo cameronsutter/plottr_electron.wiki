@@ -1,6 +1,15 @@
 Welcome to the plottr_electron wiki!
 
-# New Version Checklist
+# (New) New Version Checklist
+- [ ] bump version number in package.json
+- [ ] commit and push
+- [ ] in github, make a new release for the version number from package.json
+- [ ] wait for builds to finish
+- [ ] download files (.dmg & .exe)
+- [ ] rename from <version.number> to 'latest'
+- [ ] upload to firebase under installers/latest
+
+# (old) New Version Checklist
 - [ ] changelog
 - [ ] bump version number
 - [ ] migrations?
