@@ -8,6 +8,7 @@ Welcome to the plottr_electron wiki!
 - [ ] download files (.dmg & .exe)
 - [ ] rename from <version.number> to 'latest'
 - [ ] upload to firebase under installers/latest
+- [ ] record changes since last version in a new medium post
 
 # (old) New Version Checklist
 - [ ] changelog
