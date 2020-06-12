@@ -4,9 +4,11 @@ Welcome to the plottr_electron wiki!
 - [ ] bump version number in package.json
 - [ ] commit and push
 - [ ] in github, make a new release for the version number from package.json
+- [ ] Add less techno-babble description of changes
 - [ ] wait for builds to finish
 - [ ] download files (.dmg & .exe)
-- [ ] rename from <version.number> to 'latest'
+- [ ] build production webpack source-maps
+- [ ] upload to Rollbar
 - [ ] upload to firebase under installers/latest
 - [ ] record changes since last version in a new medium post
 
