@@ -5,3 +5,5 @@
 * "dbfd51": turn on backup
 * "3c66c9": turn off allowPrerelease
 * "a56a8a": turn on allowPrerelease
+* "186e0d": turn on diagnose update problems
+* "d0e681": turn off diagnose update problems
